@@ -187,3 +187,7 @@ O teste sobe um Moodle simulado (`test/fixtures/course.html`), executa inspeçã
 - O perfil do navegador (`.moodle-profile/`) mantém cookies e a sessão autenticada; mantenha-o fora de repositórios e não compartilhe essa pasta.
 - Abrir a página de uma atividade (modo *Abrir página*) registra a visualização no Moodle e pode marcar a atividade como concluída para a conta usada. Prefira uma conta de demonstração.
 - A interface só aceita conexões da própria máquina (`127.0.0.1`) e exige um token de acesso gerado a cada execução.
+
+## Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
