@@ -1,0 +1,15 @@
+node_modules/
+.moodle-profile/
+output/*
+!output/.gitkeep
+*.log
+.ui-profile/
+
+# Dados locais do curso (gerados pela inspeção e pela interface)
+config.json
+curso-inspecionado.json
+roteiro.json
+selecao*.json
+
+# Configurações locais do editor
+.vscode/

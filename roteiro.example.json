@@ -1,0 +1,38 @@
+{
+  "intro": {
+    "title": "Apresentação do curso",
+    "narration": "Bem-vindos ao curso. Nesta apresentação, vamos conhecer sua organização, os materiais e as atividades disponíveis."
+  },
+  "steps": [
+    {
+      "title": "Visão geral do curso",
+      "url": "https://moodle.exemplo.edu.br/course/view.php?id=123",
+      "scroll": "top",
+      "narration": "Esta é a página principal do curso. Aqui estão organizadas as unidades de aprendizagem, os materiais e as atividades.",
+      "waitMs": 5000
+    },
+    {
+      "title": "Unidade 1",
+      "url": "https://moodle.exemplo.edu.br/course/view.php?id=123",
+      "scrollTo": "#section-1",
+      "expand": "#section-1",
+      "highlight": [
+        { "selector": "#section-1", "label": "Unidade 1" },
+        { "selector": "#module-456", "label": "Questionário: Diagnóstico" }
+      ],
+      "narration": "Na Unidade 1 você encontra os materiais de estudo e o questionário diagnóstico. Recomendamos seguir a sequência indicada pelo professor.",
+      "waitMs": 4000
+    },
+    {
+      "title": "Materiais de estudo",
+      "url": "https://moodle.exemplo.edu.br/course/view.php?id=123",
+      "narration": "Observe os materiais disponibilizados em cada unidade.",
+      "waitMs": 5000,
+      "scrollY": 650
+    }
+  ],
+  "outro": {
+    "title": "Encerramento",
+    "narration": "Esta foi uma visão geral do curso. Explore os materiais e acompanhe as orientações e os prazos das atividades. Bons estudos!"
+  }
+}
